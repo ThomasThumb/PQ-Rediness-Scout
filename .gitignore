@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.pyright/
+.mypy_cache/
+*.log
+pqc-report*.json
+pqc-report*.txt
+reports/
+dist/
+build/
